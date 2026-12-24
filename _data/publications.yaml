@@ -1,8 +1,15 @@
 papers:
-  - title: "Enhancing the Reliability of Retrieval-Augmented Generation for Personalized Language Models via Rationale Quality Modeling"
-    authors: "<strong>Jamiu T. Suleiman</strong>, et al."
-    venue: "Manuscript under review"
+  - title: "Federated Early Warning for Emerging Cyber Threats: Measuring Knowledge Dissemination in Distributed Intrusion Detection"
+    authors: "<strong>Jamiu T. Suleiman</strong>, Abdulkabir Abdulraheem, Im Jung, Hokeun Kim, and Taewoo Lee"
+    venue: "IEEE BigData MLDB2026"
     year: "2026"
+    selected: y
+
+  - title: "Enhancing the Reliability of Retrieval-Augmented Generation for Personalized Language Models via Rationale Quality Modeling"
+    authors: "<strong>Jamiu T. Suleiman</strong>, Im Jung, and Hokeun Kim"
+    venue: "Scientific Reports"
+    year: "2026"
+    paper_pdf: "https://www.nature.com/articles/s41598-026-77694-0"
     selected: y
 
   - title: "Revising RVL-CDIP: Quantifying Errors and Test-Train Overlap"
@@ -11,7 +18,6 @@ papers:
     year: "2026"
     paper_pdf: "https://arxiv.org/abs/2606.31446"
     selected: y
-    
 
   - title: "From Scarcity to Efficiency: Investigating the Effects of Data Augmentation on African Machine Translation"
     authors: "..., <strong>Jamiu T. Suleiman</strong>"
